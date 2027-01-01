@@ -10,6 +10,8 @@ related_actions:
 
 Use this action to add a new PIN code to a Schlage lock, for example to give a guest or family member their own code. You can create a permanent PIN or a temporary PIN that is only active during a specific time window.
 
+A Schlage Sense that is connected over Bluetooth only supports permanent PINs, with the number of digits that the lock is set to use. It can't send a notification when a PIN is used, so the **Notify when PIN is used** option has no effect.
+
 {% include actions/ui_header.md %}
 
 To add a PIN code from an automation or a script:
