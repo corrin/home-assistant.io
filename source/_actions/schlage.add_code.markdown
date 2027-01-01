@@ -10,7 +10,7 @@ related_actions:
 
 Use this action to add a new PIN code to a Schlage lock, for example to give a guest or family member their own code. You can create a permanent PIN or a temporary PIN that is only active during a specific time window.
 
-A Schlage Sense that is connected over Bluetooth only supports permanent PINs, with the number of digits that the lock is set to use and a name of up to 48 bytes (48 unaccented letters). It can't send a notification when a PIN is used, so the **Notify when PIN is used** option has no effect.
+A Schlage Sense that is connected over Bluetooth only supports permanent PINs, and stores up to 30 of them. All PINs on the lock must have the same length: 4 digits by default, or up to 8 if you change the length at the keypad. Changing the length deletes all PINs on the lock. A PIN can't match the start of the programming code, and its name can be up to 48 bytes long (48 unaccented letters). The lock can't send a notification when a PIN is used, so the **Notify when PIN is used** option has no effect.
 
 {% include actions/ui_header.md %}
 
